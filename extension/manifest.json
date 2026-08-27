@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "CHZZK Local Korean Subtitles",
+  "version": "0.2.0",
+  "description": "Captures the active CHZZK tab and displays Korean captions produced locally on this computer.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "offscreen",
+    "storage",
+    "tabCapture"
+  ],
+  "host_permissions": [
+    "https://chzzk.naver.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src ws://127.0.0.1:8765;"
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Local Korean subtitles",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "toggle-subtitles": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Start or stop subtitles on the active CHZZK tab"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chzzk.naver.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

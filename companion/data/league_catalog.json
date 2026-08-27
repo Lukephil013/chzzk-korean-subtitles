@@ -1,0 +1,6325 @@
+{
+  "version": 2,
+  "context": "Korean League of Legends and gaming livestream speech",
+  "catalog": {
+    "provider": "Riot Data Dragon",
+    "patch": "16.17.1",
+    "locale": "ko_KR",
+    "updated_at": "2026-08-26T15:16:03+00:00"
+  },
+  "terms": [
+    {
+      "canonical": "AD",
+      "aliases": [],
+      "related_names": [
+        "에이디"
+      ],
+      "source": "curated",
+      "category": "stat",
+      "description": "attack damage or physical-damage build",
+      "uses": 0
+    },
+    {
+      "canonical": "AP",
+      "aliases": [],
+      "related_names": [
+        "에이피"
+      ],
+      "source": "curated",
+      "category": "stat",
+      "description": "ability power or magic-damage build",
+      "uses": 0
+    },
+    {
+      "canonical": "CC",
+      "aliases": [],
+      "related_names": [
+        "씨씨",
+        "씨 씨"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "crowd control",
+      "uses": 0
+    },
+    {
+      "canonical": "CS",
+      "aliases": [],
+      "related_names": [
+        "씨에스",
+        "씨 에스"
+      ],
+      "source": "curated",
+      "category": "economy",
+      "description": "minion or monster creep score",
+      "uses": 0
+    },
+    {
+      "canonical": "강가",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "map",
+      "description": "river area",
+      "uses": 0
+    },
+    {
+      "canonical": "강타",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Smite",
+      "uses": 0
+    },
+    {
+      "canonical": "갱",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "action",
+      "description": "gank",
+      "uses": 0
+    },
+    {
+      "canonical": "갱킹",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "action",
+      "description": "ganking a lane",
+      "uses": 0
+    },
+    {
+      "canonical": "공속",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "stat",
+      "description": "attack speed",
+      "uses": 0
+    },
+    {
+      "canonical": "공허 유충",
+      "aliases": [
+        "공허유충"
+      ],
+      "related_names": [
+        "유충",
+        "공허유충"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "Void Grub",
+      "uses": 0
+    },
+    {
+      "canonical": "궁",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "ability",
+      "description": "ultimate ability",
+      "uses": 0
+    },
+    {
+      "canonical": "넥서스",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "objective",
+      "description": "Nexus",
+      "uses": 0
+    },
+    {
+      "canonical": "노궁",
+      "aliases": [
+        "노 궁"
+      ],
+      "related_names": [
+        "노 궁"
+      ],
+      "source": "curated",
+      "category": "callout",
+      "description": "ultimate is unavailable",
+      "uses": 0
+    },
+    {
+      "canonical": "노텔",
+      "aliases": [
+        "노 텔"
+      ],
+      "related_names": [
+        "노 텔"
+      ],
+      "source": "curated",
+      "category": "callout",
+      "description": "Teleport is unavailable",
+      "uses": 0
+    },
+    {
+      "canonical": "노플",
+      "aliases": [
+        "노 플"
+      ],
+      "related_names": [
+        "노 플"
+      ],
+      "source": "curated",
+      "category": "callout",
+      "description": "Flash is unavailable",
+      "uses": 0
+    },
+    {
+      "canonical": "뇌지컬",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "slang",
+      "description": "game knowledge and decision-making",
+      "uses": 0
+    },
+    {
+      "canonical": "누킹",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "combat",
+      "description": "very fast burst damage",
+      "uses": 0
+    },
+    {
+      "canonical": "다이브",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "action",
+      "description": "fighting an enemy under their turret",
+      "uses": 0
+    },
+    {
+      "canonical": "던지다",
+      "aliases": [],
+      "related_names": [
+        "던짐"
+      ],
+      "source": "curated",
+      "category": "slang",
+      "description": "throw away a lead or game",
+      "uses": 0
+    },
+    {
+      "canonical": "돌거북",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "jungle",
+      "description": "Krugs jungle camp",
+      "uses": 0
+    },
+    {
+      "canonical": "두꺼비",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "jungle",
+      "description": "Gromp",
+      "uses": 0
+    },
+    {
+      "canonical": "딜교",
+      "aliases": [
+        "딜 교"
+      ],
+      "related_names": [
+        "딜 교"
+      ],
+      "source": "curated",
+      "category": "lane",
+      "description": "damage trade in lane",
+      "uses": 0
+    },
+    {
+      "canonical": "딜로스",
+      "aliases": [
+        "딜 로스"
+      ],
+      "related_names": [
+        "딜 로스"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "lost damage uptime",
+      "uses": 0
+    },
+    {
+      "canonical": "라이너",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "role",
+      "description": "a lane player",
+      "uses": 0
+    },
+    {
+      "canonical": "라인전",
+      "aliases": [
+        "라인 전"
+      ],
+      "related_names": [
+        "라인 전"
+      ],
+      "source": "curated",
+      "category": "lane",
+      "description": "laning phase",
+      "uses": 0
+    },
+    {
+      "canonical": "라인클리어",
+      "aliases": [
+        "라인 클리어"
+      ],
+      "related_names": [
+        "라인 클리어"
+      ],
+      "source": "curated",
+      "category": "lane",
+      "description": "clearing a minion wave",
+      "uses": 0
+    },
+    {
+      "canonical": "레드",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "jungle",
+      "description": "red buff or Red Brambleback",
+      "uses": 0
+    },
+    {
+      "canonical": "렙",
+      "aliases": [],
+      "related_names": [
+        "레벨"
+      ],
+      "source": "curated",
+      "category": "economy",
+      "description": "level",
+      "uses": 0
+    },
+    {
+      "canonical": "로밍",
+      "aliases": [
+        "로 밍"
+      ],
+      "related_names": [
+        "로 밍"
+      ],
+      "source": "curated",
+      "category": "action",
+      "description": "leaving lane to pressure another area",
+      "uses": 0
+    },
+    {
+      "canonical": "리쉬",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "jungle",
+      "description": "helping the jungler start a camp",
+      "uses": 0
+    },
+    {
+      "canonical": "리콜",
+      "aliases": [],
+      "related_names": [
+        "귀환"
+      ],
+      "source": "curated",
+      "category": "macro",
+      "description": "recalling to base",
+      "uses": 0
+    },
+    {
+      "canonical": "마관",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "stat",
+      "description": "magic penetration",
+      "uses": 0
+    },
+    {
+      "canonical": "말리다",
+      "aliases": [],
+      "related_names": [
+        "말림"
+      ],
+      "source": "curated",
+      "category": "slang",
+      "description": "fall far behind",
+      "uses": 0
+    },
+    {
+      "canonical": "미드",
+      "aliases": [
+        "미 드"
+      ],
+      "related_names": [
+        "미 드"
+      ],
+      "source": "curated",
+      "category": "role",
+      "description": "mid lane or mid laner",
+      "uses": 0
+    },
+    {
+      "canonical": "미아",
+      "aliases": [],
+      "related_names": [
+        "MIA"
+      ],
+      "source": "curated",
+      "category": "callout",
+      "description": "lane opponent is missing",
+      "uses": 0
+    },
+    {
+      "canonical": "바론",
+      "aliases": [
+        "바 론"
+      ],
+      "related_names": [
+        "바 론"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "Baron Nashor",
+      "uses": 0
+    },
+    {
+      "canonical": "바위게",
+      "aliases": [],
+      "related_names": [
+        "게"
+      ],
+      "source": "curated",
+      "category": "jungle",
+      "description": "Rift Scuttler",
+      "uses": 0
+    },
+    {
+      "canonical": "바텀",
+      "aliases": [],
+      "related_names": [
+        "봇"
+      ],
+      "source": "curated",
+      "category": "role",
+      "description": "bottom lane",
+      "uses": 0
+    },
+    {
+      "canonical": "방관",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "stat",
+      "description": "armor penetration",
+      "uses": 0
+    },
+    {
+      "canonical": "백도어",
+      "aliases": [
+        "백 도어"
+      ],
+      "related_names": [
+        "백 도어"
+      ],
+      "source": "curated",
+      "category": "action",
+      "description": "attacking the enemy base away from the main fight",
+      "uses": 0
+    },
+    {
+      "canonical": "밴픽",
+      "aliases": [
+        "밴 픽"
+      ],
+      "related_names": [
+        "밴 픽"
+      ],
+      "source": "curated",
+      "category": "draft",
+      "description": "champion draft and bans",
+      "uses": 0
+    },
+    {
+      "canonical": "버스",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "slang",
+      "description": "being carried by teammates",
+      "uses": 0
+    },
+    {
+      "canonical": "부쉬",
+      "aliases": [],
+      "related_names": [
+        "수풀"
+      ],
+      "source": "curated",
+      "category": "map",
+      "description": "brush",
+      "uses": 0
+    },
+    {
+      "canonical": "블루",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "jungle",
+      "description": "blue buff or Blue Sentinel",
+      "uses": 0
+    },
+    {
+      "canonical": "사이드",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "macro",
+      "description": "side lane",
+      "uses": 0
+    },
+    {
+      "canonical": "서폿",
+      "aliases": [
+        "서 폿"
+      ],
+      "related_names": [
+        "서 폿",
+        "서포터"
+      ],
+      "source": "curated",
+      "category": "role",
+      "description": "support role",
+      "uses": 0
+    },
+    {
+      "canonical": "선푸시",
+      "aliases": [
+        "선 푸시"
+      ],
+      "related_names": [
+        "선 푸시"
+      ],
+      "source": "curated",
+      "category": "lane",
+      "description": "pushing the wave first",
+      "uses": 0
+    },
+    {
+      "canonical": "선픽",
+      "aliases": [
+        "선 픽"
+      ],
+      "related_names": [
+        "선 픽"
+      ],
+      "source": "curated",
+      "category": "draft",
+      "description": "early or blind pick",
+      "uses": 0
+    },
+    {
+      "canonical": "성장",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "economy",
+      "description": "champion scaling and accumulated resources",
+      "uses": 0
+    },
+    {
+      "canonical": "솔킬",
+      "aliases": [],
+      "related_names": [
+        "솔로킬"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "solo kill",
+      "uses": 0
+    },
+    {
+      "canonical": "스노우볼",
+      "aliases": [
+        "스노우 볼"
+      ],
+      "related_names": [
+        "스노우 볼"
+      ],
+      "source": "curated",
+      "category": "macro",
+      "description": "turning a lead into a larger lead",
+      "uses": 0
+    },
+    {
+      "canonical": "스킬샷",
+      "aliases": [
+        "스킬 샷"
+      ],
+      "related_names": [
+        "스킬 샷"
+      ],
+      "source": "curated",
+      "category": "ability",
+      "description": "aimed skill shot",
+      "uses": 0
+    },
+    {
+      "canonical": "스플릿",
+      "aliases": [],
+      "related_names": [
+        "스플릿 푸시"
+      ],
+      "source": "curated",
+      "category": "action",
+      "description": "split pushing",
+      "uses": 0
+    },
+    {
+      "canonical": "시야",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "vision",
+      "description": "map vision",
+      "uses": 0
+    },
+    {
+      "canonical": "어그로",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "combat",
+      "description": "enemy attention or target focus",
+      "uses": 0
+    },
+    {
+      "canonical": "억제기",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "objective",
+      "description": "inhibitor",
+      "uses": 0
+    },
+    {
+      "canonical": "역갱",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "action",
+      "description": "counter-gank",
+      "uses": 0
+    },
+    {
+      "canonical": "오브젝트",
+      "aliases": [
+        "오브 젝트"
+      ],
+      "related_names": [
+        "오브 젝트"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "neutral map objective",
+      "uses": 0
+    },
+    {
+      "canonical": "와드",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "vision",
+      "description": "ward",
+      "uses": 0
+    },
+    {
+      "canonical": "용",
+      "aliases": [],
+      "related_names": [
+        "드래곤"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "elemental dragon",
+      "uses": 0
+    },
+    {
+      "canonical": "운영",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "macro",
+      "description": "macro play and map management",
+      "uses": 0
+    },
+    {
+      "canonical": "원딜",
+      "aliases": [
+        "원 딜"
+      ],
+      "related_names": [
+        "원 딜"
+      ],
+      "source": "curated",
+      "category": "role",
+      "description": "bottom-lane attack-damage carry",
+      "uses": 0
+    },
+    {
+      "canonical": "이니시",
+      "aliases": [],
+      "related_names": [
+        "이니쉬"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "engage that starts a fight",
+      "uses": 0
+    },
+    {
+      "canonical": "장로",
+      "aliases": [],
+      "related_names": [
+        "장로용",
+        "장로 드래곤"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "Elder Dragon",
+      "uses": 0
+    },
+    {
+      "canonical": "전령",
+      "aliases": [],
+      "related_names": [
+        "협곡의 전령"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "Rift Herald",
+      "uses": 0
+    },
+    {
+      "canonical": "점멸",
+      "aliases": [
+        "점 멸"
+      ],
+      "related_names": [
+        "점 멸"
+      ],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Flash",
+      "uses": 0
+    },
+    {
+      "canonical": "점화",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Ignite",
+      "uses": 0
+    },
+    {
+      "canonical": "정글",
+      "aliases": [
+        "정 글"
+      ],
+      "related_names": [
+        "정 글"
+      ],
+      "source": "curated",
+      "category": "role",
+      "description": "jungle role",
+      "uses": 0
+    },
+    {
+      "canonical": "정글링",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "jungle",
+      "description": "clearing jungle camps",
+      "uses": 0
+    },
+    {
+      "canonical": "정화",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Cleanse",
+      "uses": 0
+    },
+    {
+      "canonical": "제압골",
+      "aliases": [],
+      "related_names": [
+        "제압 골드"
+      ],
+      "source": "curated",
+      "category": "economy",
+      "description": "shutdown gold",
+      "uses": 0
+    },
+    {
+      "canonical": "제어 와드",
+      "aliases": [
+        "제어와드"
+      ],
+      "source": "curated",
+      "category": "vision",
+      "description": "Control Ward",
+      "english_name": "Control Ward",
+      "riot_ids": [
+        "2055"
+      ],
+      "patch": "16.17.1",
+      "uses": 0,
+      "related_names": [
+        "제어와드",
+        "핑와"
+      ]
+    },
+    {
+      "canonical": "주도권",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "lane",
+      "description": "lane priority or initiative",
+      "uses": 0
+    },
+    {
+      "canonical": "지속딜",
+      "aliases": [
+        "지속 딜"
+      ],
+      "related_names": [
+        "지속 딜"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "sustained damage",
+      "uses": 0
+    },
+    {
+      "canonical": "카운터픽",
+      "aliases": [
+        "카운터 픽"
+      ],
+      "related_names": [
+        "카운터 픽"
+      ],
+      "source": "curated",
+      "category": "draft",
+      "description": "counter-pick",
+      "uses": 0
+    },
+    {
+      "canonical": "카이팅",
+      "aliases": [
+        "카이 팅"
+      ],
+      "related_names": [
+        "카이 팅"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "attacking while maintaining distance",
+      "uses": 0
+    },
+    {
+      "canonical": "카정",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "action",
+      "description": "invading the enemy jungle",
+      "uses": 0
+    },
+    {
+      "canonical": "칼날부리",
+      "aliases": [],
+      "related_names": [
+        "칼부"
+      ],
+      "source": "curated",
+      "category": "jungle",
+      "description": "Raptors jungle camp",
+      "uses": 0
+    },
+    {
+      "canonical": "캐리",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "slang",
+      "description": "carry the game",
+      "uses": 0
+    },
+    {
+      "canonical": "코어템",
+      "aliases": [
+        "코어 템"
+      ],
+      "related_names": [
+        "코어 템"
+      ],
+      "source": "curated",
+      "category": "item",
+      "description": "completed core item",
+      "uses": 0
+    },
+    {
+      "canonical": "쿨",
+      "aliases": [],
+      "related_names": [
+        "쿨타임",
+        "쿨 타임"
+      ],
+      "source": "curated",
+      "category": "ability",
+      "description": "ability cooldown",
+      "uses": 0
+    },
+    {
+      "canonical": "킬각",
+      "aliases": [
+        "킬 각"
+      ],
+      "related_names": [
+        "킬 각"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "an opportunity to secure a kill",
+      "uses": 0
+    },
+    {
+      "canonical": "탈진",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Exhaust",
+      "uses": 0
+    },
+    {
+      "canonical": "탑",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "role",
+      "description": "top lane or top laner",
+      "uses": 0
+    },
+    {
+      "canonical": "턴",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "macro",
+      "description": "a team's timing window to act",
+      "uses": 0
+    },
+    {
+      "canonical": "텔포",
+      "aliases": [],
+      "related_names": [
+        "텔레포트"
+      ],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Teleport",
+      "uses": 0
+    },
+    {
+      "canonical": "템트리",
+      "aliases": [
+        "템 트리"
+      ],
+      "related_names": [
+        "템 트리"
+      ],
+      "source": "curated",
+      "category": "item",
+      "description": "item build path",
+      "uses": 0
+    },
+    {
+      "canonical": "트롤",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "slang",
+      "description": "intentionally or severely disruptive play",
+      "uses": 0
+    },
+    {
+      "canonical": "패시브",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "ability",
+      "description": "passive ability",
+      "uses": 0
+    },
+    {
+      "canonical": "포킹",
+      "aliases": [
+        "포 킹"
+      ],
+      "related_names": [
+        "포 킹"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "long-range chip damage",
+      "uses": 0
+    },
+    {
+      "canonical": "포탑",
+      "aliases": [],
+      "related_names": [
+        "타워"
+      ],
+      "source": "curated",
+      "category": "objective",
+      "description": "turret",
+      "uses": 0
+    },
+    {
+      "canonical": "폭딜",
+      "aliases": [
+        "폭 딜"
+      ],
+      "related_names": [
+        "폭 딜"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "burst damage",
+      "uses": 0
+    },
+    {
+      "canonical": "푸시",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "lane",
+      "description": "pushing a minion wave",
+      "uses": 0
+    },
+    {
+      "canonical": "프리징",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "lane",
+      "description": "holding a minion wave in place",
+      "uses": 0
+    },
+    {
+      "canonical": "피지컬",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "slang",
+      "description": "mechanical skill",
+      "uses": 0
+    },
+    {
+      "canonical": "한타",
+      "aliases": [
+        "한 타"
+      ],
+      "related_names": [
+        "한 타"
+      ],
+      "source": "curated",
+      "category": "combat",
+      "description": "team fight",
+      "uses": 0
+    },
+    {
+      "canonical": "합류",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "macro",
+      "description": "joining teammates",
+      "uses": 0
+    },
+    {
+      "canonical": "현상금",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "economy",
+      "description": "champion or objective bounty",
+      "uses": 0
+    },
+    {
+      "canonical": "회복",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "summoner_spell",
+      "description": "Heal",
+      "uses": 0
+    },
+    {
+      "canonical": "후픽",
+      "aliases": [
+        "후 픽"
+      ],
+      "related_names": [
+        "후 픽"
+      ],
+      "source": "curated",
+      "category": "draft",
+      "description": "later counter-pick",
+      "uses": 0
+    },
+    {
+      "canonical": "흡혈",
+      "aliases": [],
+      "related_names": [],
+      "source": "curated",
+      "category": "stat",
+      "description": "life steal or healing from damage",
+      "uses": 0
+    },
+    {
+      "canonical": "B.F. 대검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (B. F. Sword)",
+      "english_name": "B. F. Sword",
+      "riot_ids": [
+        "1038"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "가고일 돌갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Gargoyle Stoneplate)",
+      "english_name": "Gargoyle Stoneplate",
+      "riot_ids": [
+        "663193"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "가렌",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Garen)",
+      "english_name": "Garen",
+      "riot_ids": [
+        "86"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "가시 갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Thornmail)",
+      "english_name": "Thornmail",
+      "riot_ids": [
+        "3075",
+        "323075"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "갈라진 하늘",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sundered Sky)",
+      "english_name": "Sundered Sky",
+      "riot_ids": [
+        "6610"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "갈리오",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Galio)",
+      "english_name": "Galio",
+      "riot_ids": [
+        "3"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "강철 인장",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Steel Sigil)",
+      "english_name": "Steel Sigil",
+      "riot_ids": [
+        "2019"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "강철심장",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Heartsteel)",
+      "english_name": "Heartsteel",
+      "riot_ids": [
+        "3084"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "강철의 솔라리 펜던트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Locket of the Iron Solari)",
+      "english_name": "Locket of the Iron Solari",
+      "riot_ids": [
+        "3190",
+        "323190"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "강철의 영약",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Elixir of Iron)",
+      "english_name": "Elixir of Iron",
+      "riot_ids": [
+        "2138"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "갱플랭크",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Gangplank)",
+      "english_name": "Gangplank",
+      "riot_ids": [
+        "41"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "거대한 히드라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Titanic Hydra)",
+      "english_name": "Titanic Hydra",
+      "riot_ids": [
+        "3748"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "거인의 허리띠",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Giant's Belt)",
+      "english_name": "Giant's Belt",
+      "riot_ids": [
+        "1011"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "건메탈 군화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Gunmetal Greaves)",
+      "english_name": "Gunmetal Greaves",
+      "riot_ids": [
+        "3172"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "경계",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Terminus)",
+      "english_name": "Terminus",
+      "riot_ids": [
+        "3302"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "고속 연사포",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Rapid Firecannon)",
+      "english_name": "Rapid Firecannon",
+      "riot_ids": [
+        "3094"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "곡괭이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Pickaxe)",
+      "english_name": "Pickaxe",
+      "riot_ids": [
+        "1037"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "곡궁",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Recurve Bow)",
+      "english_name": "Recurve Bow",
+      "riot_ids": [
+        "1043"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "공허의 지팡이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Void Staff)",
+      "english_name": "Void Staff",
+      "riot_ids": [
+        "3135"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "공허한 광휘",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hollow Radiance)",
+      "english_name": "Hollow Radiance",
+      "riot_ids": [
+        "6664"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "광전사의 군화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Berserker's Greaves)",
+      "english_name": "Berserker's Greaves",
+      "riot_ids": [
+        "3006"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "광휘의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sheen)",
+      "english_name": "Sheen",
+      "riot_ids": [
+        "3057"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "구원",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Redemption)",
+      "english_name": "Redemption",
+      "riot_ids": [
+        "3107",
+        "323107"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "구인수의 격노검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Guinsoo's Rageblade)",
+      "english_name": "Guinsoo's Rageblade",
+      "riot_ids": [
+        "3124"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "굶주린 히드라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Ravenous Hydra)",
+      "english_name": "Ravenous Hydra",
+      "riot_ids": [
+        "3074"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "균열 생성기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Riftmaker)",
+      "english_name": "Riftmaker",
+      "riot_ids": [
+        "4633"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "그라가스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Gragas)",
+      "english_name": "Gragas",
+      "riot_ids": [
+        "79"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "그레이브즈",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Graves)",
+      "english_name": "Graves",
+      "riot_ids": [
+        "104"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "그림자 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Umbral Glaive)",
+      "english_name": "Umbral Glaive",
+      "riot_ids": [
+        "3179"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "그림자불꽃",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Shadowflame)",
+      "english_name": "Shadowflame",
+      "riot_ids": [
+        "4645"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "그웬",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Gwen)",
+      "english_name": "Gwen",
+      "riot_ids": [
+        "887"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "금지된 우상",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Forbidden Idol)",
+      "english_name": "Forbidden Idol",
+      "riot_ids": [
+        "3114"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "기괴한 가면",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Haunting Guise)",
+      "english_name": "Haunting Guise",
+      "riot_ids": [
+        "3147"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "기사의 맹세",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Knight's Vow)",
+      "english_name": "Knight's Vow",
+      "riot_ids": [
+        "3109",
+        "323109"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "꽁지깃",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Rectrix)",
+      "english_name": "Rectrix",
+      "riot_ids": [
+        "6690"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "꽃피는 새벽의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sword of Blossoming Dawn)",
+      "english_name": "Sword of Blossoming Dawn",
+      "riot_ids": [
+        "664011"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "꿈 생성기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Dream Maker)",
+      "english_name": "Dream Maker",
+      "riot_ids": [
+        "3870"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "끝없는 갈망",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Endless Hunger)",
+      "english_name": "Endless Hunger",
+      "riot_ids": [
+        "2517"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "끝없는 절망",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Unending Despair)",
+      "english_name": "Unending Despair",
+      "riot_ids": [
+        "2502"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "나르",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Gnar)",
+      "english_name": "Gnar",
+      "riot_ids": [
+        "150"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "나미",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nami)",
+      "english_name": "Nami",
+      "riot_ids": [
+        "267"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "나보리 명멸검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Navori Flickerblade)",
+      "english_name": "Navori Flickerblade",
+      "riot_ids": [
+        "6675"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "나서스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nasus)",
+      "english_name": "Nasus",
+      "riot_ids": [
+        "75"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "나피리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Naafiri)",
+      "english_name": "Naafiri",
+      "riot_ids": [
+        "950"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "내셔의 이빨",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Nashor's Tooth)",
+      "english_name": "Nashor's Tooth",
+      "riot_ids": [
+        "3115"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "노틸러스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nautilus)",
+      "english_name": "Nautilus",
+      "riot_ids": [
+        "111"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "녹턴",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nocturne)",
+      "english_name": "Nocturne",
+      "riot_ids": [
+        "56"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "누누와 윌럼프",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nunu & Willump)",
+      "english_name": "Nunu & Willump",
+      "riot_ids": [
+        "20"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "니달리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nidalee)",
+      "english_name": "Nidalee",
+      "riot_ids": [
+        "76"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "니코",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Neeko)",
+      "english_name": "Neeko",
+      "riot_ids": [
+        "518"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "닐라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Nilah)",
+      "english_name": "Nilah",
+      "riot_ids": [
+        "895"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "다리우스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Darius)",
+      "english_name": "Darius",
+      "riot_ids": [
+        "122"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "다이애나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Diana)",
+      "english_name": "Diana",
+      "riot_ids": [
+        "131"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "단검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Dagger)",
+      "english_name": "Dagger",
+      "riot_ids": [
+        "1042"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "대자연의 힘",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Force of Nature)",
+      "english_name": "Force of Nature",
+      "riot_ids": [
+        "4401"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "대천사의 지팡이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Archangel's Staff)",
+      "english_name": "Archangel's Staff",
+      "riot_ids": [
+        "3003",
+        "323003"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "덤불 조끼",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bramble Vest)",
+      "english_name": "Bramble Vest",
+      "riot_ids": [
+        "3076"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도란의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Doran's Blade)",
+      "english_name": "Doran's Blade",
+      "riot_ids": [
+        "1055"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도란의 반지",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Doran's Ring)",
+      "english_name": "Doran's Ring",
+      "riot_ids": [
+        "1056"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도란의 방패",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Doran's Shield)",
+      "english_name": "Doran's Shield",
+      "riot_ids": [
+        "1054"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도란의 투구",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Doran's Helm)",
+      "english_name": "Doran's Helm",
+      "riot_ids": [
+        "1120"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도란의 활",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Doran's Bow)",
+      "english_name": "Doran's Bow",
+      "riot_ids": [
+        "1086"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도미닉 경의 인사",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Lord Dominik's Regards)",
+      "english_name": "Lord Dominik's Regards",
+      "riot_ids": [
+        "3036"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "도박꾼의 칼날",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Gambler's Blade)",
+      "english_name": "Gambler's Blade",
+      "riot_ids": [
+        "667101"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "독사의 송곳니",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Serpent's Fang)",
+      "english_name": "Serpent's Fang",
+      "riot_ids": [
+        "6695"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "드레이븐",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Draven)",
+      "english_name": "Draven",
+      "riot_ids": [
+        "119"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "땅굴 채굴기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Tunneler)",
+      "english_name": "Tunneler",
+      "riot_ids": [
+        "2021"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "라바돈의 죽음모자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Rabadon's Deathcap)",
+      "english_name": "Rabadon's Deathcap",
+      "riot_ids": [
+        "3089"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "라이즈",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ryze)",
+      "english_name": "Ryze",
+      "riot_ids": [
+        "13"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "라일라이의 수정홀",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Rylai's Crystal Scepter)",
+      "english_name": "Rylai's Crystal Scepter",
+      "riot_ids": [
+        "3116"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "라칸",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Rakan)",
+      "english_name": "Rakan",
+      "riot_ids": [
+        "497"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "란두인의 예언",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Randuin's Omen)",
+      "english_name": "Randuin's Omen",
+      "riot_ids": [
+        "3143"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "람머스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Rammus)",
+      "english_name": "Rammus",
+      "riot_ids": [
+        "33"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "럭스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Lux)",
+      "english_name": "Lux",
+      "riot_ids": [
+        "99"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "럼블",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Rumble)",
+      "english_name": "Rumble",
+      "riot_ids": [
+        "68"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "레나타 글라스크",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Renata Glasc)",
+      "english_name": "Renata Glasc",
+      "riot_ids": [
+        "888"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "레넥톤",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Renekton)",
+      "english_name": "Renekton",
+      "riot_ids": [
+        "58"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "레오나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Leona)",
+      "english_name": "Leona",
+      "riot_ids": [
+        "89"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "렉사이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Rek'Sai)",
+      "english_name": "Rek'Sai",
+      "riot_ids": [
+        "421"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "렐",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Rell)",
+      "english_name": "Rell",
+      "riot_ids": [
+        "526"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "렝가",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Rengar)",
+      "english_name": "Rengar",
+      "riot_ids": [
+        "107"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "로크",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Locke)",
+      "english_name": "Locke",
+      "riot_ids": [
+        "805"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "롱소드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Long Sword)",
+      "english_name": "Long Sword",
+      "riot_ids": [
+        "1036"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "루난의 허리케인",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Runaan's Hurricane)",
+      "english_name": "Runaan's Hurricane",
+      "riot_ids": [
+        "3085"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "루덴의 메아리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Luden's Echo)",
+      "english_name": "Luden's Echo",
+      "riot_ids": [
+        "6655"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "루비 수정",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Ruby Crystal)",
+      "english_name": "Ruby Crystal",
+      "riot_ids": [
+        "1028"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "루시안",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Lucian)",
+      "english_name": "Lucian",
+      "riot_ids": [
+        "236"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "룰루",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Lulu)",
+      "english_name": "Lulu",
+      "riot_ids": [
+        "117"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "르블랑",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (LeBlanc)",
+      "english_name": "LeBlanc",
+      "riot_ids": [
+        "7"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "리 신",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Lee Sin)",
+      "english_name": "Lee Sin",
+      "riot_ids": [
+        "64"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "리븐",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Riven)",
+      "english_name": "Riven",
+      "riot_ids": [
+        "92"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "리산드라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Lissandra)",
+      "english_name": "Lissandra",
+      "riot_ids": [
+        "127"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "리안드리의 고통",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Liandry's Torment)",
+      "english_name": "Liandry's Torment",
+      "riot_ids": [
+        "6653"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "리치베인",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Lich Bane)",
+      "english_name": "Lich Bane",
+      "riot_ids": [
+        "3100"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "릴리아",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Lillia)",
+      "english_name": "Lillia",
+      "riot_ids": [
+        "876"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마나무네",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Manamune)",
+      "english_name": "Manamune",
+      "riot_ids": [
+        "3004",
+        "323004"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법공학 교류 발전기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hextech Alternator)",
+      "english_name": "Hextech Alternator",
+      "riot_ids": [
+        "3145"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법공학 로켓 벨트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hextech Rocketbelt)",
+      "english_name": "Hextech Rocketbelt",
+      "riot_ids": [
+        "3152"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법공학 총검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hextech Gunblade)",
+      "english_name": "Hextech Gunblade",
+      "riot_ids": [
+        "3146",
+        "663146"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법광학 장치 C44",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hexoptics C44)",
+      "english_name": "Hexoptics C44",
+      "riot_ids": [
+        "2523"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법무효화의 망토",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Null-Magic Mantle)",
+      "english_name": "Null-Magic Mantle",
+      "riot_ids": [
+        "1033"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법사의 신발",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sorcerer's Shoes)",
+      "english_name": "Sorcerer's Shoes",
+      "riot_ids": [
+        "3020"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법사의 최후",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Wit's End)",
+      "english_name": "Wit's End",
+      "riot_ids": [
+        "3091"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마법의 영약",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Elixir of Sorcery)",
+      "english_name": "Elixir of Sorcery",
+      "riot_ids": [
+        "2139"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마스터 이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Master Yi)",
+      "english_name": "Master Yi",
+      "riot_ids": [
+        "11"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "마오카이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Maokai)",
+      "english_name": "Maokai",
+      "riot_ids": [
+        "57"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "말자하",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Malzahar)",
+      "english_name": "Malzahar",
+      "riot_ids": [
+        "90"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "말파이트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Malphite)",
+      "english_name": "Malphite",
+      "riot_ids": [
+        "54"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "망각의 구",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Oblivion Orb)",
+      "english_name": "Oblivion Orb",
+      "riot_ids": [
+        "3916"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "망령의 두건",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Spectre's Cowl)",
+      "english_name": "Spectre's Cowl",
+      "riot_ids": [
+        "3211"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "망원형 개조",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Farsight Alteration)",
+      "english_name": "Farsight Alteration",
+      "riot_ids": [
+        "3363"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "망자의 갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Dead Man's Plate)",
+      "english_name": "Dead Man's Plate",
+      "riot_ids": [
+        "3742"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "맬모셔스의 아귀",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Maw of Malmortius)",
+      "english_name": "Maw of Malmortius",
+      "riot_ids": [
+        "3156"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "메자이의 영혼약탈자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Mejai's Soulstealer)",
+      "english_name": "Mejai's Soulstealer",
+      "riot_ids": [
+        "3041"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "멜",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Mel)",
+      "english_name": "Mel",
+      "riot_ids": [
+        "800"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "명석함의 아이오니아 장화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Ionian Boots of Lucidity)",
+      "english_name": "Ionian Boots of Lucidity",
+      "riot_ids": [
+        "3158"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "모데카이저",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Mordekaiser)",
+      "english_name": "Mordekaiser",
+      "riot_ids": [
+        "82"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "모렐로노미콘",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Morellonomicon)",
+      "english_name": "Morellonomicon",
+      "riot_ids": [
+        "3165"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "모르가나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Morgana)",
+      "english_name": "Morgana",
+      "riot_ids": [
+        "25"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "몰락한 왕의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Blade of The Ruined King)",
+      "english_name": "Blade of The Ruined King",
+      "riot_ids": [
+        "3153"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "무덤꽃",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cryptbloom)",
+      "english_name": "Cryptbloom",
+      "riot_ids": [
+        "3137"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "무장 진격",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Armored Advance)",
+      "english_name": "Armored Advance",
+      "riot_ids": [
+        "3174"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "무한의 대검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Infinity Edge)",
+      "english_name": "Infinity Edge",
+      "riot_ids": [
+        "3031"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "문도 박사",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Dr. Mundo)",
+      "english_name": "Dr. Mundo",
+      "riot_ids": [
+        "36"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "미스 포츈",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Miss Fortune)",
+      "english_name": "Miss Fortune",
+      "riot_ids": [
+        "21"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "미카엘의 축복",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Mikael's Blessing)",
+      "english_name": "Mikael's Blessing",
+      "riot_ids": [
+        "3222",
+        "323222"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "민첩성의 망토",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cloak of Agility)",
+      "english_name": "Cloak of Agility",
+      "riot_ids": [
+        "1018"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "밀리오",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Milio)",
+      "english_name": "Milio",
+      "riot_ids": [
+        "902"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "바드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Bard)",
+      "english_name": "Bard",
+      "riot_ids": [
+        "432"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "바루스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Varus)",
+      "english_name": "Varus",
+      "riot_ids": [
+        "110"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "바미의 불씨",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bami's Cinder)",
+      "english_name": "Bami's Cinder",
+      "riot_ids": [
+        "6660"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "바이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Vi)",
+      "english_name": "Vi",
+      "riot_ids": [
+        "254"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "발걸음 분쇄기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Stridebreaker)",
+      "english_name": "Stridebreaker",
+      "riot_ids": [
+        "6631"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "밤의 끝자락",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Edge of Night)",
+      "english_name": "Edge of Night",
+      "riot_ids": [
+        "3814"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "방출의 마법봉",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Blasting Wand)",
+      "english_name": "Blasting Wand",
+      "riot_ids": [
+        "1026"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "밴들유리 거울",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bandleglass Mirror)",
+      "english_name": "Bandleglass Mirror",
+      "riot_ids": [
+        "4642"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "밴들파이프",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bandlepipes)",
+      "english_name": "Bandlepipes",
+      "riot_ids": [
+        "2524"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "밴시의 장막",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Banshee's Veil)",
+      "english_name": "Banshee's Veil",
+      "riot_ids": [
+        "3102"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "베이가",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Veigar)",
+      "english_name": "Veigar",
+      "riot_ids": [
+        "45"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "베이가의 승천의 부적",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Veigar's Talisman of Ascension)",
+      "english_name": "Veigar's Talisman of Ascension",
+      "riot_ids": [
+        "663064"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "베인",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Vayne)",
+      "english_name": "Vayne",
+      "riot_ids": [
+        "67"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "벡스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Vex)",
+      "english_name": "Vex",
+      "riot_ids": [
+        "711"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "벨베스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Bel'Veth)",
+      "english_name": "Bel'Veth",
+      "riot_ids": [
+        "200"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "벨코즈",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Vel'Koz)",
+      "english_name": "Vel'Koz",
+      "riot_ids": [
+        "161"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "벼락폭풍검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Voltaic Cyclosword)",
+      "english_name": "Voltaic Cyclosword",
+      "riot_ids": [
+        "6699"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "별빛밤 망토",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cloak of Starry Night)",
+      "english_name": "Cloak of Starry Night",
+      "riot_ids": [
+        "663059"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "볼리베어",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Volibear)",
+      "english_name": "Volibear",
+      "riot_ids": [
+        "106"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "부서진 여왕의 왕관",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Crown of the Shattered Queen)",
+      "english_name": "Crown of the Shattered Queen",
+      "riot_ids": [
+        "664644"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "부서진 팔목 보호대",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Shattered Armguard)",
+      "english_name": "Shattered Armguard",
+      "riot_ids": [
+        "2421"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "분노의 영약",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Elixir of Wrath)",
+      "english_name": "Elixir of Wrath",
+      "riot_ids": [
+        "2140"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "불경한 히드라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Profane Hydra)",
+      "english_name": "Profane Hydra",
+      "riot_ids": [
+        "6698"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "불멸의 길",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Immortal Path)",
+      "english_name": "Immortal Path",
+      "riot_ids": [
+        "3168"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "불멸의 철갑궁",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Immortal Shieldbow)",
+      "english_name": "Immortal Shieldbow",
+      "riot_ids": [
+        "6673"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "불사대마왕의 왕관",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Demon King's Crown)",
+      "english_name": "Demon King's Crown",
+      "riot_ids": [
+        "663056"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "불타는 향로",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Ardent Censer)",
+      "english_name": "Ardent Censer",
+      "riot_ids": [
+        "323504",
+        "3504"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "브라움",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Braum)",
+      "english_name": "Braum",
+      "riot_ids": [
+        "201"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "브라이어",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Briar)",
+      "english_name": "Briar",
+      "riot_ids": [
+        "233"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "브랜드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Brand)",
+      "english_name": "Brand",
+      "riot_ids": [
+        "63"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "블라디미르",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Vladimir)",
+      "english_name": "Vladimir",
+      "riot_ids": [
+        "8"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "블리츠크랭크",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Blitzcrank)",
+      "english_name": "Blitzcrank",
+      "riot_ids": [
+        "53"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "비상의 월갑",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Winged Moonplate)",
+      "english_name": "Winged Moonplate",
+      "riot_ids": [
+        "3066"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "비에고",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Viego)",
+      "english_name": "Viego",
+      "riot_ids": [
+        "234"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "빅토르",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Viktor)",
+      "english_name": "Viktor",
+      "riot_ids": [
+        "112"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "빛나는 티끌",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Glowing Mote)",
+      "english_name": "Glowing Mote",
+      "riot_ids": [
+        "2022"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "뽀삐",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Poppy)",
+      "english_name": "Poppy",
+      "riot_ids": [
+        "78"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "사라진 양피지",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Lost Chapter)",
+      "english_name": "Lost Chapter",
+      "riot_ids": [
+        "3802"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "사미라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Samira)",
+      "english_name": "Samira",
+      "riot_ids": [
+        "360"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "사슬끈 분쇄자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Chainlaced Crushers)",
+      "english_name": "Chainlaced Crushers",
+      "riot_ids": [
+        "3173"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "사이온",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Sion)",
+      "english_name": "Sion",
+      "riot_ids": [
+        "14"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "사일러스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Sylas)",
+      "english_name": "Sylas",
+      "riot_ids": [
+        "517"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "사파이어 수정",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sapphire Crystal)",
+      "english_name": "Sapphire Crystal",
+      "riot_ids": [
+        "1027"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "살점포식자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Flesheater)",
+      "english_name": "Flesheater",
+      "riot_ids": [
+        "667112"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "삼위일체",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Trinity Force)",
+      "english_name": "Trinity Force",
+      "riot_ids": [
+        "3078"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "새끼 바람돌이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Gustwalker Hatchling)",
+      "english_name": "Gustwalker Hatchling",
+      "riot_ids": [
+        "1102",
+        "1106"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "새끼 이끼쿵쿵이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Mosstomper Seedling)",
+      "english_name": "Mosstomper Seedling",
+      "riot_ids": [
+        "1103",
+        "1105"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "새끼 화염발톱",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Scorchclaw Pup)",
+      "english_name": "Scorchclaw Pup",
+      "riot_ids": [
+        "1101",
+        "1107"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "새벽심장",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Dawncore)",
+      "english_name": "Dawncore",
+      "riot_ids": [
+        "326621",
+        "6621"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "샤코",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Shaco)",
+      "english_name": "Shaco",
+      "riot_ids": [
+        "35"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "서풍",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Zephyr)",
+      "english_name": "Zephyr",
+      "riot_ids": [
+        "663172"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "선체파괴자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hullbreaker)",
+      "english_name": "Hullbreaker",
+      "riot_ids": [
+        "3181"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "세계 지도집",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (World Atlas)",
+      "english_name": "World Atlas",
+      "riot_ids": [
+        "3865"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "세나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Senna)",
+      "english_name": "Senna",
+      "riot_ids": [
+        "235"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "세라핀",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Seraphine)",
+      "english_name": "Seraphine",
+      "riot_ids": [
+        "147"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "세릴다의 원한",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Serylda's Grudge)",
+      "english_name": "Serylda's Grudge",
+      "riot_ids": [
+        "6694"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "세주아니",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Sejuani)",
+      "english_name": "Sejuani",
+      "riot_ids": [
+        "113"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "세트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Sett)",
+      "english_name": "Sett",
+      "riot_ids": [
+        "875"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "소나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Sona)",
+      "english_name": "Sona",
+      "riot_ids": [
+        "37"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "소라카",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Soraka)",
+      "english_name": "Soraka",
+      "riot_ids": [
+        "16"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "속삭이는 머리띠",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Whispering Circlet)",
+      "english_name": "Whispering Circlet",
+      "riot_ids": [
+        "2526",
+        "322526"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "쇠사슬 조끼",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Chain Vest)",
+      "english_name": "Chain Vest",
+      "riot_ids": [
+        "1031"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "쇼진의 창",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Spear of Shojin)",
+      "english_name": "Spear of Shojin",
+      "riot_ids": [
+        "3161"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수은 장식띠",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Quicksilver Sash)",
+      "english_name": "Quicksilver Sash",
+      "riot_ids": [
+        "3140"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수정 팔 보호구",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Crystalline Bracer)",
+      "english_name": "Crystalline Bracer",
+      "riot_ids": [
+        "3801"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수호 천사",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Guardian Angel)",
+      "english_name": "Guardian Angel",
+      "riot_ids": [
+        "3026"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수호자의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Guardian's Blade)",
+      "english_name": "Guardian's Blade",
+      "riot_ids": [
+        "3177"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수호자의 망치",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Guardian's Hammer)",
+      "english_name": "Guardian's Hammer",
+      "riot_ids": [
+        "3184"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수호자의 보주",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Guardian's Orb)",
+      "english_name": "Guardian's Orb",
+      "riot_ids": [
+        "3112"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수호자의 뿔피리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Guardian's Horn)",
+      "english_name": "Guardian's Horn",
+      "riot_ids": [
+        "2051"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "수확의 낫",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cull)",
+      "english_name": "Cull",
+      "riot_ids": [
+        "1083"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "쉔",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Shen)",
+      "english_name": "Shen",
+      "riot_ids": [
+        "98"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "쉬바나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Shyvana)",
+      "english_name": "Shyvana",
+      "riot_ids": [
+        "102"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "슈렐리아의 군가",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Shurelya's Battlesong)",
+      "english_name": "Shurelya's Battlesong",
+      "riot_ids": [
+        "2065",
+        "322065"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "스몰더",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Smolder)",
+      "english_name": "Smolder",
+      "riot_ids": [
+        "901"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "스웨인",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Swain)",
+      "english_name": "Swain",
+      "riot_ids": [
+        "50"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "스카너",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Skarner)",
+      "english_name": "Skarner",
+      "riot_ids": [
+        "72"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "스태틱의 단검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Statikk Shiv)",
+      "english_name": "Statikk Shiv",
+      "riot_ids": [
+        "3087"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "스테락의 도전",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sterak's Gage)",
+      "english_name": "Sterak's Gage",
+      "riot_ids": [
+        "3053"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "시비르",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Sivir)",
+      "english_name": "Sivir",
+      "riot_ids": [
+        "15"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신 짜오",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Xin Zhao)",
+      "english_name": "Xin Zhao",
+      "riot_ids": [
+        "5"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신드라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Syndra)",
+      "english_name": "Syndra",
+      "riot_ids": [
+        "134"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신록의 장벽",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Verdant Barrier)",
+      "english_name": "Verdant Barrier",
+      "riot_ids": [
+        "4632"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신성의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sword of the Divine)",
+      "english_name": "Sword of the Divine",
+      "riot_ids": [
+        "663060"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신속의 장화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Boots of Swiftness)",
+      "english_name": "Boots of Swiftness",
+      "riot_ids": [
+        "3009"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신속행진",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Swiftmarch)",
+      "english_name": "Swiftmarch",
+      "riot_ids": [
+        "3170"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "신지드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Singed)",
+      "english_name": "Singed",
+      "riot_ids": [
+        "27"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "실체화 장비",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Actualizer)",
+      "english_name": "Actualizer",
+      "riot_ids": [
+        "2522"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "실험적 마공학판",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Experimental Hexplate)",
+      "english_name": "Experimental Hexplate",
+      "riot_ids": [
+        "3073"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "심연의 가면",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Abyssal Mask)",
+      "english_name": "Abyssal Mask",
+      "riot_ids": [
+        "328020",
+        "8020"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "쓰레쉬",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Thresh)",
+      "english_name": "Thresh",
+      "riot_ids": [
+        "412"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "쓸데없이 큰 지팡이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Needlessly Large Rod)",
+      "english_name": "Needlessly Large Rod",
+      "riot_ids": [
+        "1058"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ahri)",
+      "english_name": "Ahri",
+      "riot_ids": [
+        "103"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아무무",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Amumu)",
+      "english_name": "Amumu",
+      "riot_ids": [
+        "32"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아우렐리온 솔",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Aurelion Sol)",
+      "english_name": "Aurelion Sol",
+      "riot_ids": [
+        "136"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아이번",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ivern)",
+      "english_name": "Ivern",
+      "riot_ids": [
+        "427"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아지르",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Azir)",
+      "english_name": "Azir",
+      "riot_ids": [
+        "268"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아칼리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Akali)",
+      "english_name": "Akali",
+      "riot_ids": [
+        "84"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아크샨",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Akshan)",
+      "english_name": "Akshan",
+      "riot_ids": [
+        "166"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아트록스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Aatrox)",
+      "english_name": "Aatrox",
+      "riot_ids": [
+        "266"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아트마의 심판",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Atma's Reckoning)",
+      "english_name": "Atma's Reckoning",
+      "riot_ids": [
+        "663039"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "아펠리오스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Aphelios)",
+      "english_name": "Aphelios",
+      "riot_ids": [
+        "523"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "악마사냥꾼의 화살",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Fiendhunter Bolts)",
+      "english_name": "Fiendhunter Bolts",
+      "riot_ids": [
+        "2512"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "악마의 마법서",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Fiendish Codex)",
+      "english_name": "Fiendish Codex",
+      "riot_ids": [
+        "3108"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "악의",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Malignance)",
+      "english_name": "Malignance",
+      "riot_ids": [
+        "3118"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "알리스타",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Alistar)",
+      "english_name": "Alistar",
+      "riot_ids": [
+        "12"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "암베사",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ambessa)",
+      "english_name": "Ambessa",
+      "riot_ids": [
+        "799"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "암흑의 인장",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Dark Seal)",
+      "english_name": "Dark Seal",
+      "riot_ids": [
+        "1082"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "애니",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Annie)",
+      "english_name": "Annie",
+      "riot_ids": [
+        "1"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "애니비아",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Anivia)",
+      "english_name": "Anivia",
+      "riot_ids": [
+        "34"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "애쉬",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ashe)",
+      "english_name": "Ashe",
+      "riot_ids": [
+        "22"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "야수화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (The Brutalizer)",
+      "english_name": "The Brutalizer",
+      "riot_ids": [
+        "2020"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "야스오",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Yasuo)",
+      "english_name": "Yasuo",
+      "riot_ids": [
+        "157"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "어둠불꽃 횃불",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Blackfire Torch)",
+      "english_name": "Blackfire Torch",
+      "riot_ids": [
+        "2503"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "억겁의 카탈리스트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Catalyst of Aeons)",
+      "english_name": "Catalyst of Aeons",
+      "riot_ids": [
+        "3803"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "얼어붙은 건틀릿",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Iceborn Gauntlet)",
+      "english_name": "Iceborn Gauntlet",
+      "riot_ids": [
+        "6662"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "얼어붙은 심장",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Frozen Heart)",
+      "english_name": "Frozen Heart",
+      "riot_ids": [
+        "3110",
+        "323110"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "얼음 방패",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Glacial Buckler)",
+      "english_name": "Glacial Buckler",
+      "riot_ids": [
+        "3024"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "에코",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ekko)",
+      "english_name": "Ekko",
+      "riot_ids": [
+        "245"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "에테르 환영",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Aether Wisp)",
+      "english_name": "Aether Wisp",
+      "riot_ids": [
+        "3113"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "엘리스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Elise)",
+      "english_name": "Elise",
+      "riot_ids": [
+        "60"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "여신의 눈물",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Tear of the Goddess)",
+      "english_name": "Tear of the Goddess",
+      "riot_ids": [
+        "3070",
+        "323070"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "역병의 보석",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Blighting Jewel)",
+      "english_name": "Blighting Jewel",
+      "riot_ids": [
+        "4630"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "열정의 검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Zeal)",
+      "english_name": "Zeal",
+      "riot_ids": [
+        "3086"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "영겁의 지팡이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Rod of Ages)",
+      "english_name": "Rod of Ages",
+      "riot_ids": [
+        "326657",
+        "6657"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "예언자의 렌즈",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Oracle Lens)",
+      "english_name": "Oracle Lens",
+      "riot_ids": [
+        "3364"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "오공",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Wukong)",
+      "english_name": "Wukong",
+      "riot_ids": [
+        "62"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "오로라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Aurora)",
+      "english_name": "Aurora",
+      "riot_ids": [
+        "893"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "오른",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ornn)",
+      "english_name": "Ornn",
+      "riot_ids": [
+        "516"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "오리아나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Orianna)",
+      "english_name": "Orianna",
+      "riot_ids": [
+        "61"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "오만",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hubris)",
+      "english_name": "Hubris",
+      "riot_ids": [
+        "6697"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "온기가 필요한 자의 도끼",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hearthbound Axe)",
+      "english_name": "Hearthbound Axe",
+      "riot_ids": [
+        "3051"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "올라프",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Olaf)",
+      "english_name": "Olaf",
+      "riot_ids": [
+        "2"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "요네",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Yone)",
+      "english_name": "Yone",
+      "riot_ids": [
+        "777"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "요릭",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Yorick)",
+      "english_name": "Yorick",
+      "riot_ids": [
+        "83"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "요새파괴자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bastionbreaker)",
+      "english_name": "Bastionbreaker",
+      "riot_ids": [
+        "2520"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "요우무의 유령검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Youmuu's Ghostblade)",
+      "english_name": "Youmuu's Ghostblade",
+      "riot_ids": [
+        "3142"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "요정의 부적",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Faerie Charm)",
+      "english_name": "Faerie Charm",
+      "riot_ids": [
+        "1004"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "용암의 방패",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Shield of Molten Stone)",
+      "english_name": "Shield of Molten Stone",
+      "riot_ids": [
+        "663058"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "우디르",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Udyr)",
+      "english_name": "Udyr",
+      "riot_ids": [
+        "77"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "우르곳",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Urgot)",
+      "english_name": "Urgot",
+      "riot_ids": [
+        "6"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "우주의 추진력",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cosmic Drive)",
+      "english_name": "Cosmic Drive",
+      "riot_ids": [
+        "4629"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "운명의 재",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Fated Ashes)",
+      "english_name": "Fated Ashes",
+      "riot_ids": [
+        "2508"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "워모그의 갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Warmog's Armor)",
+      "english_name": "Warmog's Armor",
+      "riot_ids": [
+        "3083"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "워윅",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Warwick)",
+      "english_name": "Warwick",
+      "riot_ids": [
+        "19"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "원기 회복의 구슬",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Rejuvenation Bead)",
+      "english_name": "Rejuvenation Bead",
+      "riot_ids": [
+        "1006"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "원칙의 원형낫",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Axiom Arc)",
+      "english_name": "Axiom Arc",
+      "riot_ids": [
+        "6696"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "원형질 안전벨트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Protoplasm Harness)",
+      "english_name": "Protoplasm Harness",
+      "riot_ids": [
+        "2525"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "월석 재생기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Moonstone Renewer)",
+      "english_name": "Moonstone Renewer",
+      "riot_ids": [
+        "326617",
+        "6617"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "월식",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Eclipse)",
+      "english_name": "Eclipse",
+      "riot_ids": [
+        "6692"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "유나라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Yunara)",
+      "english_name": "Yunara",
+      "riot_ids": [
+        "804"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "유령 무희",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Phantom Dancer)",
+      "english_name": "Phantom Dancer",
+      "riot_ids": [
+        "3046"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "유미",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Yuumi)",
+      "english_name": "Yuumi",
+      "riot_ids": [
+        "350"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "윤 탈 야생화살",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Yun Tal Wildarrows)",
+      "english_name": "Yun Tal Wildarrows",
+      "riot_ids": [
+        "3032"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "음전자 망토",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Negatron Cloak)",
+      "english_name": "Negatron Cloak",
+      "riot_ids": [
+        "1057"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "이렐리아",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Irelia)",
+      "english_name": "Irelia",
+      "riot_ids": [
+        "39"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "이블린",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Evelynn)",
+      "english_name": "Evelynn",
+      "riot_ids": [
+        "28"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "이즈리얼",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ezreal)",
+      "english_name": "Ezreal",
+      "riot_ids": [
+        "81"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "일라오이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Illaoi)",
+      "english_name": "Illaoi",
+      "riot_ids": [
+        "420"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "자르반 4세",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Jarvan IV)",
+      "english_name": "Jarvan IV",
+      "riot_ids": [
+        "59"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "자야",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Xayah)",
+      "english_name": "Xayah",
+      "riot_ids": [
+        "498"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "자이라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zyra)",
+      "english_name": "Zyra",
+      "riot_ids": [
+        "143"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "자자크의 세계가시",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Zaz'Zak's Realmspike)",
+      "english_name": "Zaz'Zak's Realmspike",
+      "riot_ids": [
+        "3871"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "자크",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zac)",
+      "english_name": "Zac",
+      "riot_ids": [
+        "154"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "자헨",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zaahen)",
+      "english_name": "Zaahen",
+      "riot_ids": [
+        "904"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "잔나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Janna)",
+      "english_name": "Janna",
+      "riot_ids": [
+        "40"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "잔혹 행위",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cruelty)",
+      "english_name": "Cruelty",
+      "riot_ids": [
+        "667109"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "장화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Boots)",
+      "english_name": "Boots",
+      "riot_ids": [
+        "1001"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "잭스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Jax)",
+      "english_name": "Jax",
+      "riot_ids": [
+        "24"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "절정의 화살",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Noonquiver)",
+      "english_name": "Noonquiver",
+      "riot_ids": [
+        "6670"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "점화석",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Kindlegem)",
+      "english_name": "Kindlegem",
+      "riot_ids": [
+        "3067"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "정령의 형상",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Spirit Visage)",
+      "english_name": "Spirit Visage",
+      "riot_ids": [
+        "3065"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "정수 약탈자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Essence Reaver)",
+      "english_name": "Essence Reaver",
+      "riot_ids": [
+        "3508"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "정찰병의 새총",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Scout's Slingshot)",
+      "english_name": "Scout's Slingshot",
+      "riot_ids": [
+        "3144"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "제국의 명령",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Imperial Mandate)",
+      "english_name": "Imperial Mandate",
+      "riot_ids": [
+        "324005",
+        "4005"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "제드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zed)",
+      "english_name": "Zed",
+      "riot_ids": [
+        "238"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "제라스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Xerath)",
+      "english_name": "Xerath",
+      "riot_ids": [
+        "101"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "제리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zeri)",
+      "english_name": "Zeri",
+      "riot_ids": [
+        "221"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "제이스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Jayce)",
+      "english_name": "Jayce",
+      "riot_ids": [
+        "126"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "조이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zoe)",
+      "english_name": "Zoe",
+      "riot_ids": [
+        "142"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "존야의 모래시계",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Zhonya's Hourglass)",
+      "english_name": "Zhonya's Hourglass",
+      "riot_ids": [
+        "3157"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "주문투척자의 신발",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Spellslinger's Shoes)",
+      "english_name": "Spellslinger's Shoes",
+      "riot_ids": [
+        "3175"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "주문포식자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Hexdrinker)",
+      "english_name": "Hexdrinker",
+      "riot_ids": [
+        "3155"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "죽음의 무도",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Death's Dance)",
+      "english_name": "Death's Dance",
+      "riot_ids": [
+        "6333"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "증폭의 고서",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Amplifying Tome)",
+      "english_name": "Amplifying Tome",
+      "riot_ids": [
+        "1052"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "지배자의 피갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Overlord's Bloodmail)",
+      "english_name": "Overlord's Bloodmail",
+      "riot_ids": [
+        "2501"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "지크의 융합",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Zeke's Convergence)",
+      "english_name": "Zeke's Convergence",
+      "riot_ids": [
+        "3050",
+        "323050"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "지평선의 초점",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Horizon Focus)",
+      "english_name": "Horizon Focus",
+      "riot_ids": [
+        "4628"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "직스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Ziggs)",
+      "english_name": "Ziggs",
+      "riot_ids": [
+        "115"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "진",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Jhin)",
+      "english_name": "Jhin",
+      "riot_ids": [
+        "202"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "질리언",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Zilean)",
+      "english_name": "Zilean",
+      "riot_ids": [
+        "26"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "징수의 총",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (The Collector)",
+      "english_name": "The Collector",
+      "riot_ids": [
+        "6676",
+        "667666"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "징크스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Jinx)",
+      "english_name": "Jinx",
+      "riot_ids": [
+        "222"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "처형인의 대검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Executioner's Calling)",
+      "english_name": "Executioner's Calling",
+      "riot_ids": [
+        "3123"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "천 갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cloth Armor)",
+      "english_name": "Cloth Armor",
+      "riot_ids": [
+        "1029"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "천상의 이의",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Celestial Opposition)",
+      "english_name": "Celestial Opposition",
+      "riot_ids": [
+        "3869"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "체력 물약",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Health Potion)",
+      "english_name": "Health Potion",
+      "riot_ids": [
+        "2003"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "초가스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Cho'Gath)",
+      "english_name": "Cho'Gath",
+      "riot_ids": [
+        "31"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "최후의 속삭임",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Last Whisper)",
+      "english_name": "Last Whisper",
+      "riot_ids": [
+        "3035"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "추적자의 팔목 보호대",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Seeker's Armguard)",
+      "english_name": "Seeker's Armguard",
+      "riot_ids": [
+        "2420"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "충전형 물약",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Refillable Potion)",
+      "english_name": "Refillable Potion",
+      "riot_ids": [
+        "2031"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "칠흑의 양날 도끼",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Black Cleaver)",
+      "english_name": "Black Cleaver",
+      "riot_ids": [
+        "3071"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카르마",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Karma)",
+      "english_name": "Karma",
+      "riot_ids": [
+        "43"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카밀",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Camille)",
+      "english_name": "Camille",
+      "riot_ids": [
+        "164"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카사딘",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kassadin)",
+      "english_name": "Kassadin",
+      "riot_ids": [
+        "38"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카서스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Karthus)",
+      "english_name": "Karthus",
+      "riot_ids": [
+        "30"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카시오페아",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Cassiopeia)",
+      "english_name": "Cassiopeia",
+      "riot_ids": [
+        "69"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카이사",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kai'Sa)",
+      "english_name": "Kai'Sa",
+      "riot_ids": [
+        "145"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카직스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kha'Zix)",
+      "english_name": "Kha'Zix",
+      "riot_ids": [
+        "121"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카타리나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Katarina)",
+      "english_name": "Katarina",
+      "riot_ids": [
+        "55"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "카파 주스",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Cappa Juice)",
+      "english_name": "Cappa Juice",
+      "riot_ids": [
+        "2141"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "칼리스타",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kalista)",
+      "english_name": "Kalista",
+      "riot_ids": [
+        "429"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "칼리스타의 칠흑의 창",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Kalista's Black Spear)",
+      "english_name": "Kalista's Black Spear",
+      "riot_ids": [
+        "3599",
+        "3600"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "케넨",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kennen)",
+      "english_name": "Kennen",
+      "riot_ids": [
+        "85"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "케이닉 루컨",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Kaenic Rookern)",
+      "english_name": "Kaenic Rookern",
+      "riot_ids": [
+        "2504"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "케이틀린",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Caitlyn)",
+      "english_name": "Caitlyn",
+      "riot_ids": [
+        "51"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "케인",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kayn)",
+      "english_name": "Kayn",
+      "riot_ids": [
+        "141"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "케일",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kayle)",
+      "english_name": "Kayle",
+      "riot_ids": [
+        "10"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "코그모",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kog'Maw)",
+      "english_name": "Kog'Maw",
+      "riot_ids": [
+        "96"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "코르키",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Corki)",
+      "english_name": "Corki",
+      "riot_ids": [
+        "42"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "콜필드의 전투 망치",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Caulfield's Warhammer)",
+      "english_name": "Caulfield's Warhammer",
+      "riot_ids": [
+        "3133"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "퀸",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Quinn)",
+      "english_name": "Quinn",
+      "riot_ids": [
+        "133"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "크라켄 학살자",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Kraken Slayer)",
+      "english_name": "Kraken Slayer",
+      "riot_ids": [
+        "6672"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "크산테",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (K'Sante)",
+      "english_name": "K'Sante",
+      "riot_ids": [
+        "897"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "클레드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kled)",
+      "english_name": "Kled",
+      "riot_ids": [
+        "240"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "키아나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Qiyana)",
+      "english_name": "Qiyana",
+      "riot_ids": [
+        "246"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "킨드레드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Kindred)",
+      "english_name": "Kindred",
+      "riot_ids": [
+        "203"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "타릭",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Taric)",
+      "english_name": "Taric",
+      "riot_ids": [
+        "44"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "탈론",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Talon)",
+      "english_name": "Talon",
+      "riot_ids": [
+        "91"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "탈리야",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Taliyah)",
+      "english_name": "Taliyah",
+      "riot_ids": [
+        "163"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "탐 켄치",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Tahm Kench)",
+      "english_name": "Tahm Kench",
+      "riot_ids": [
+        "223"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "탐식의 망치",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Phage)",
+      "english_name": "Phage",
+      "riot_ids": [
+        "3044"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "탐욕의 군화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Gluttonous Greaves)",
+      "english_name": "Gluttonous Greaves",
+      "riot_ids": [
+        "3008"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "태양불꽃 방패",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Sunfire Aegis)",
+      "english_name": "Sunfire Aegis",
+      "riot_ids": [
+        "3068"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "태양의 썰매",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Solstice Sleigh)",
+      "english_name": "Solstice Sleigh",
+      "riot_ids": [
+        "3876"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "톱날 단검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Serrated Dirk)",
+      "english_name": "Serrated Dirk",
+      "riot_ids": [
+        "3134"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "투명 와드",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Stealth Ward)",
+      "english_name": "Stealth Ward",
+      "riot_ids": [
+        "3340"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "트런들",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Trundle)",
+      "english_name": "Trundle",
+      "riot_ids": [
+        "48"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "트리스타나",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Tristana)",
+      "english_name": "Tristana",
+      "riot_ids": [
+        "18"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "트린다미어",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Tryndamere)",
+      "english_name": "Tryndamere",
+      "riot_ids": [
+        "23"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "트위스티드 페이트",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Twisted Fate)",
+      "english_name": "Twisted Fate",
+      "riot_ids": [
+        "4"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "트위치",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Twitch)",
+      "english_name": "Twitch",
+      "riot_ids": [
+        "29"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "티모",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Teemo)",
+      "english_name": "Teemo",
+      "riot_ids": [
+        "17"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "티아맷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Tiamat)",
+      "english_name": "Tiamat",
+      "riot_ids": [
+        "3077"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "파수꾼의 갑옷",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Warden's Mail)",
+      "english_name": "Warden's Mail",
+      "riot_ids": [
+        "3082"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "파이크",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Pyke)",
+      "english_name": "Pyke",
+      "riot_ids": [
+        "555"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "판금 장화",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Plated Steelcaps)",
+      "english_name": "Plated Steelcaps",
+      "riot_ids": [
+        "3047"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "판테온",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Pantheon)",
+      "english_name": "Pantheon",
+      "riot_ids": [
+        "80"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "폭풍 쇄도",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Stormsurge)",
+      "english_name": "Stormsurge",
+      "riot_ids": [
+        "4646"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "폭풍갈퀴",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Stormrazor)",
+      "english_name": "Stormrazor",
+      "riot_ids": [
+        "3095"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "피들스틱",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Fiddlesticks)",
+      "english_name": "Fiddlesticks",
+      "riot_ids": [
+        "9"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "피바라기",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bloodthirster)",
+      "english_name": "Bloodthirster",
+      "riot_ids": [
+        "3072"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "피오라",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Fiora)",
+      "english_name": "Fiora",
+      "riot_ids": [
+        "114"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "피의 노래",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bloodsong)",
+      "english_name": "Bloodsong",
+      "riot_ids": [
+        "3877"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "피즈",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Fizz)",
+      "english_name": "Fizz",
+      "riot_ids": [
+        "105"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "필멸자의 운명",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Mortal Reminder)",
+      "english_name": "Mortal Reminder",
+      "riot_ids": [
+        "3033"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "핏빛 명석함",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Crimson Lucidity)",
+      "english_name": "Crimson Lucidity",
+      "riot_ids": [
+        "3171"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "핏빛 저주",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Bloodletter's Curse)",
+      "english_name": "Bloodletter's Curse",
+      "riot_ids": [
+        "8010"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "하이머딩거",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Heimerdinger)",
+      "english_name": "Heimerdinger",
+      "riot_ids": [
+        "74"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "해신 작쇼",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Jak'Sho, The Protean)",
+      "english_name": "Jak'Sho, The Protean",
+      "riot_ids": [
+        "6665"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "허수아비",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Scarecrow Effigy)",
+      "english_name": "Scarecrow Effigy",
+      "riot_ids": [
+        "3330"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "헤르메스의 발걸음",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Mercury's Treads)",
+      "english_name": "Mercury's Treads",
+      "riot_ids": [
+        "3111"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "헤르메스의 시미터",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Mercurial Scimitar)",
+      "english_name": "Mercurial Scimitar",
+      "riot_ids": [
+        "3139"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "헤카림",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Hecarim)",
+      "english_name": "Hecarim",
+      "riot_ids": [
+        "120"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "헬리아의 메아리",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Echoes of Helia)",
+      "english_name": "Echoes of Helia",
+      "riot_ids": [
+        "326620",
+        "6620"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "혹한의 손길",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Winter's Approach)",
+      "english_name": "Winter's Approach",
+      "riot_ids": [
+        "3119",
+        "323119"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "화공 펑크 사슬검",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Chempunk Chainsword)",
+      "english_name": "Chempunk Chainsword",
+      "riot_ids": [
+        "6609"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "황혼과 새벽",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Dusk and Dawn)",
+      "english_name": "Dusk and Dawn",
+      "riot_ids": [
+        "2510"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "흐르는 물의 지팡이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Staff of Flowing Water)",
+      "english_name": "Staff of Flowing Water",
+      "riot_ids": [
+        "326616",
+        "6616"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "흐웨이",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "champion",
+      "description": "League champion (Hwei)",
+      "english_name": "Hwei",
+      "riot_ids": [
+        "910"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    },
+    {
+      "canonical": "흡혈의 낫",
+      "aliases": [],
+      "source": "riot-ddragon",
+      "category": "item",
+      "description": "Summoner's Rift item (Vampiric Scepter)",
+      "english_name": "Vampiric Scepter",
+      "riot_ids": [
+        "1053"
+      ],
+      "patch": "16.17.1",
+      "uses": 0
+    }
+  ]
+}

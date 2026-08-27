@@ -1,0 +1,31 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, "Segoe UI", sans-serif;
+  background: #111816;
+  color: #edf8f4;
+}
+
+body {
+  width: 300px;
+  margin: 0;
+}
+
+main { padding: 18px; }
+.eyebrow { color: #33d69f; font-size: 11px; font-weight: 800; letter-spacing: 0.16em; }
+h1 { margin: 5px 0 14px; font-size: 19px; line-height: 1.2; }
+.status { min-height: 20px; margin: 0 0 12px; color: #a9bcb5; font-size: 13px; }
+.status.error { color: #ff9e9e; }
+button {
+  width: 100%;
+  padding: 10px 13px;
+  border: 0;
+  border-radius: 8px;
+  background: #20c991;
+  color: #07110e;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+button.stop { background: #ff7676; color: #210707; }
+button:disabled { cursor: wait; opacity: 0.55; }
+.hint { margin: 12px 0 0; color: #7f918b; font-size: 11.5px; line-height: 1.45; }

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CHZZK Local Transcript</title>
+    <link rel="stylesheet" href="/transcript.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CHZZK LOCAL SUBTITLES</p>
+        <h1>Korean transcript</h1>
+      </div>
+      <div class="status-wrap">
+        <span id="status-dot" class="status-dot"></span>
+        <span id="status">Connecting…</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="live-card" aria-labelledby="live-heading">
+        <div class="section-heading">
+          <div>
+            <p class="label">LIVE GENERATED TEXT</p>
+            <h2 id="live-heading">Current caption</h2>
+          </div>
+          <span id="model" class="model"></span>
+        </div>
+        <p id="current" class="current" lang="ko">Waiting for Korean speech…</p>
+        <p id="current-english" class="current-english" lang="en" hidden></p>
+      </section>
+
+      <section class="agent-card" aria-labelledby="agent-heading">
+        <div class="section-heading">
+          <div>
+            <p class="label">LOCAL CONTEXT MEMORY</p>
+            <h2 id="agent-heading">League-aware correction</h2>
+          </div>
+          <span id="agent-mode" class="agent-mode">Local only</span>
+        </div>
+        <div class="agent-stats">
+          <div><strong id="term-count">0</strong><span>stored terms</span></div>
+          <div><strong id="learned-count">0</strong><span>AI-learned aliases</span></div>
+          <div><strong id="cache-count">0</strong><span>cached corrections</span></div>
+          <div><strong id="translation-cache-count">0</strong><span>cached translations</span></div>
+          <div><strong id="api-call-count">0</strong><span>API calls</span></div>
+          <div><strong id="token-count">0</strong><span>total tokens</span></div>
+        </div>
+        <details>
+          <summary>View stored vocabulary</summary>
+          <div id="glossary" class="glossary"></div>
+        </details>
+      </section>
+
+      <section class="history" aria-labelledby="history-heading">
+        <div class="history-header">
+          <div>
+            <p class="label">ROLLING SNAPSHOTS</p>
+            <h2 id="history-heading">Transcript history</h2>
+          </div>
+          <div class="actions">
+            <label class="english-toggle" title="Show contextual English beneath new Korean captions">
+              <input id="english-toggle" type="checkbox" role="switch">
+              <span class="toggle-track" aria-hidden="true"><span></span></span>
+              <span>English</span>
+            </label>
+            <button id="copy" type="button">Copy transcript</button>
+            <button id="clear" class="secondary" type="button">Clear</button>
+          </div>
+        </div>
+        <p class="explanation">Turn on English to place a contextual translation beneath the newest Korean captions. Requests are queued at a safe rate and cached locally; older rolling snapshots may be skipped while it catches up. You can also click a Korean word for a detailed translation.</p>
+        <p id="save-status" class="save-status">New captions are saved locally.</p>
+        <ol id="entries" class="entries"></ol>
+        <p id="empty" class="empty">Generated captions will appear here.</p>
+      </section>
+    </main>
+
+    <dialog id="translation-dialog" class="translation-dialog" aria-labelledby="translation-word">
+      <div class="dialog-header">
+        <div>
+          <p class="label">CONTEXT TRANSLATION</p>
+          <h2 id="translation-word" lang="ko">Selected word</h2>
+        </div>
+        <button id="translation-close" class="icon-button" type="button" aria-label="Close translation">×</button>
+      </div>
+      <div id="translation-loading" class="translation-loading">Translating with the surrounding League context…</div>
+      <div id="translation-result" hidden>
+        <p class="translation-label">In this context</p>
+        <p id="translation-meaning" class="translation-meaning"></p>
+        <p class="translation-label">Full caption</p>
+        <p id="translation-sentence" class="translation-sentence"></p>
+        <p id="translation-note" class="translation-note"></p>
+        <p id="translation-source" class="translation-source"></p>
+      </div>
+      <p id="translation-error" class="translation-error" hidden></p>
+      <p class="privacy-note">Only the clicked text and three short caption fragments are sent. The API key stays in the local Python companion.</p>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/transcript.js"></script>
+  </body>
+</html>
